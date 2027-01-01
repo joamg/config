@@ -17,6 +17,9 @@ URL-REGEX,"(Subject|HELO|SMTP)",DIRECT
 DOMAIN-SUFFIX,local,DIRECT
 DOMAIN-SUFFIX,edgedl.me.gvt1.com,DIRECT
 DOMAIN-SUFFIX,dl.google.com,DIRECT
+DOMAIN-SUFFIX,lh3.googleusercontent.com,DIRECT
+DOMAIN-SUFFIX,clients2.google.com,DIRECT
+DOMAIN-SUFFIX,clients2.googleusercontent.com,DIRECT
 IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
 IP-CIDR,17.0.0.0/8,DIRECT,no-resolve
 IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
